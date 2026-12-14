@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.Calendar" parent="@style/Theme.Calendar.Base">
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

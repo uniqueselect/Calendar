@@ -1,0 +1,3 @@
+6a9e47a3a9fb18c139e06ef045662a3ccab8a33cf1f917b72bb360964bab802d  Unique-Select-Calendar-v1.0.apk
+234da92c31c81c384c4254dec1cd461d2c7af709b3abb4b566a4e3d29c5dda4c  Unique-Select-Calendar-v1.0.apk.idsig
+d49cc54886112f268fb2e8416711e9d5a0b9cdee2ad8125124b8b530256e3726  Unique-Select-Calendar-v1.0-source.zip
